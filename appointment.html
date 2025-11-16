@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Janji Temu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container form-container">
+
+    <h1>Pendaftaran Janji Temu</h1>
+    <p class="subtitle">Sistem Informasi Rumah Sakit</p>
+
+    <div class="content">
+
+        <!-- ==================== CARI PASIEN ==================== -->
+        <div class="panel">
+            <h2>Cari Pasien</h2>
+
+            <div class="form-group">
+                <label>No. Rekam Medis (No. RM)</label>
+                <input type="text" placeholder="RM20240523001">
+            </div>
+
+            <div class="form-group">
+                <label>Nama Lengkap Pasien</label>
+                <input type="text" placeholder="Nama Pasien">
+            </div>
+
+            <button class="btn-primary">CARI</button>
+
+            <div class="result-box">
+                <p><strong>Pasien Ditemukan:</strong></p>
+                <p>No. RM: RM20240523001</p>
+                <p>Nama: Budi Santoso</p>
+            </div>
+        </div>
+
+        <!-- ==================== DETAIL JANJI TEMU ==================== -->
+        <div class="panel">
+            <h2>Detail Janji Temu</h2>
+
+            <div class="form-group">
+                <label>Pilih Dokter</label>
+                <select>
+                    <option disabled selected>Pilih Dokter</option>
+                    <option>Dr. Siti Aminah (Umum)</option>
+                    <option>Dr. R.M. Suryo (Gigi)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Tanggal Kunjungan</label>
+                <input type="date">
+            </div>
+
+            <div class="form-group">
+                <label>Waktu Kunjungan</label>
+                <select>
+                    <option>09:00 - 10:00</option>
+                    <option>10:00 - 11:00</option>
+                    <option>13:00 - 14:00</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Keluhan Awal Pasien (Ringkas)</label>
+                <textarea rows="4" placeholder="Tuliskan keluhan awal pasien..."></textarea>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="actions">
+        <a href="index.html" class="btn-cancel" style="margin-bottom:10px; display:inline-block;">Kembali ke Rekam Medis</a>
+        <button class="btn-success">BUAT JANJI</button>
+        <button class="btn-cancel">BATAL</button>
+    </div>
+
+    <p class="footer-text">© 2024. Semua Hak Dilindungi.</p>
+
+</div>
+
+</body>
+</html>

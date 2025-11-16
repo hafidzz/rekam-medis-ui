@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekam Medis Elektronik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Rekam Medis Elektronik</h1>
+    <p class="subtitle">Sistem Informaiin Rumah Sadait</p>
+
+    <div class="content">
+
+        <!-- ==================== Panel Antrian ==================== -->
+        <div class="panel">
+            <h2>Antrian Pasien Hari Ini</h2>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>No. RM</th>
+                        <th>Nama</th>
+                        <th>Keluhan Awal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>RM20240523001</td>
+                        <td>—</td>
+                        <td>Sakit Kencing</td>
+                    </tr>
+                    <tr>
+                        <td>RM20240523002</td>
+                        <td>—</td>
+                        <td>Demam</td>
+                    </tr>
+                    <tr>
+                        <td>RM20240523001</td>
+                        <td>—</td>
+                        <td>Demam</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <button class="btn-primary">Periksa Pasien</button>
+        </div>
+
+        <!-- ==================== Panel Pemeriksaan ==================== -->
+        <div class="panel">
+            <h2>Detail Pemeriksaan</h2>
+
+            <div class="form-group">
+                <label>Anamnesia Bedoa</label>
+                <input type="text" placeholder="Diagnosis (ICD-11 etc)">
+            </div>
+
+            <div class="form-group">
+                <label>Diagnosa Medis</label>
+                <input type="text" placeholder="Konsultasi Dokter Umum">
+            </div>
+
+            <h3>Tindakan Medis</h3>
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Pilih Tindakan</label>
+                    <input type="text" placeholder="Nama tindakan">
+                </div>
+                <div class="form-group">
+                    <label>Jumlah</label>
+                    <input type="number" placeholder="0">
+                </div>
+            </div>
+
+            <h3>Resep Obat</h3>
+            <table class="table small">
+                <thead>
+                    <tr>
+                        <th>Obat</th>
+                        <th>Jumlah</th>
+                        <th>Disiapkan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Paracetamol 500mg</td>
+                        <td>1</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Amoxicillin Paket</td>
+                        <td>1</td>
+                        <td>1</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+
+    <div class="actions">
+        <a href="appointment.html" class="btn-primary" style="text-decoration:none; display:inline-block; padding:10px 18px; border-radius:8px; color:white;">Buat Janji Temu</a>
+        <button class="btn-success">Selesai Pemeriksaan</button>
+        <button class="btn-cancel">Batal</button>
+    </div>
+
+</div>
+
+</body>
+</html>

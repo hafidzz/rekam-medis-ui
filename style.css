@@ -1,0 +1,124 @@
+body {
+    background: #2b2f38;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: #ffffff;
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    margin: 0;
+}
+
+.subtitle {
+    text-align: center;
+    margin: 5px 0 25px;
+    color: gray;
+    font-size: 14px;
+}
+
+.content {
+    display: flex;
+    gap: 25px;
+}
+
+.panel {
+    flex: 1;
+    background: #f5f6f7;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.table th {
+    background: #e3e3e3;
+    padding: 10px;
+    text-align: left;
+}
+
+.table td {
+    background: white;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.table.small td,
+.table.small th {
+    font-size: 13px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 10px;
+    background: #1976d2;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.btn-primary:hover {
+    background: #145ea3;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.actions {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-success {
+    padding: 12px 25px;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-cancel {
+    padding: 12px 25px;
+    background: #999;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-success:hover { background: #3f8d41; }
+.btn-cancel:hover { background: #7a7a7a; }
